@@ -1,0 +1,3 @@
+# repotemplate
+The template repo...
+Please edit LICENSE, .gitignore accordingly + add dependabot.
